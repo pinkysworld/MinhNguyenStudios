@@ -124,8 +124,25 @@ def badge(kind, lang):
     return f'<img src="{src}" alt="{alt}" width="{w}" height="44" loading="lazy">'
 
 
+# Kampagnen-ID für Microsoft-Store-Links (Partner Center → Acquisitions), Schema <app>-studio-<sprache>, siehe NeueIdeen/MS_Kampagnen_IDs.md
+MS_CID = {"9N1WQT29BF8W": "littlekeepings", "9N6JM2J3LC27": "monatsklar", "9N71QS2JNCVW": "kleinerreparierer", "9NB7QSNC6MJQ": "belegora",
+          "9NHXXNR55XT6": "kontor", "9NJN21Z01WPM": "pathrova", "9NRVKF4456H6": "docloft", "9NSDC58HLFRR": "folvane", "9NSRPBK9PL5N": "cogwisp",
+          "9NV63LMD4RRV": "scrivolo", "9P6WTFZ3XF96": "safesort", "9PF13FM93XSJ": "speakanchor", "9PGTW423BB1H": "summgarten",
+          "9PJV28CQJV8K": "chatbound", "9PL3RT8GS1NX": "plainprint"}
+
+
+def store_url(k, u, lang):
+    if k == "play":
+        return u + "&amp;hl=" + lang
+    if k == "ms" and "cid=" not in u:
+        pid = u.rsplit("/", 1)[-1].split("?")[0]
+        if pid in MS_CID:
+            return u + ("&amp;" if "?" in u else "?") + f"cid={MS_CID[pid]}-studio-{lang}"
+    return u
+
+
 def store_links(stores, lang):
-    return "".join(f'<a class="badge" href="{u + "&amp;hl=" + lang if k == "play" else u}" target="_blank" rel="noopener">{badge(k, lang)}</a>'
+    return "".join(f'<a class="badge" href="{store_url(k, u, lang)}" target="_blank" rel="noopener">{badge(k, lang)}</a>'
                    for k, u in sorted(stores, key=lambda x: ORDER[x[0]]))
 
 
