@@ -56,7 +56,7 @@ APPS = [
   "Haushaltsbuch für Windows – offline und ohne Abo.", "Household budget book for Windows – offline, no subscription."),
  ("belegora", "Belegora", "finanzen", ["Windows"], True, S+"belegora/", [("ms", MS+"9NB7QSNC6MJQ")],
   "Belege, Geräte und Garantiefristen an einem Ort, offline.", "Receipts, devices and warranty dates in one place, offline."),
- ("tastenflink", "Tenfingo", "lernen", ["Windows"], False, S+"Tenfingo/", [],
+ ("tastenflink", "Tenfingo", "lernen", ["Windows"], True, S+"Tenfingo/", [("ms", MS+"9MZKDKG0ZNL6")],
   "Zehnfingerschreiben lernen – Schritt für Schritt, ohne Konto.", "Learn to touch-type – step by step, no account."),
  ("speakanchor", "SpeakAnchor", "lernen", ["Windows"], True, S+"SpeakAnchor/", [("ms", MS+"9PF13FM93XSJ")],
   "Teleprompter mit Redner-Timer, beim Teilen in Teams, Zoom und OBS nicht zu sehen.", "Teleprompter with speaker timer, not visible when sharing in Teams, Zoom or OBS."),
@@ -125,7 +125,7 @@ def badge(kind, lang):
 
 
 # Kampagnen-ID für Microsoft-Store-Links (Partner Center → Acquisitions), Schema <app>-studio-<sprache>, siehe NeueIdeen/MS_Kampagnen_IDs.md
-MS_CID = {"9N1WQT29BF8W": "littlekeepings", "9N6JM2J3LC27": "monatsklar", "9N71QS2JNCVW": "kleinerreparierer", "9NB7QSNC6MJQ": "belegora",
+MS_CID = {"9MZKDKG0ZNL6": "tenfingo", "9N1WQT29BF8W": "littlekeepings", "9N6JM2J3LC27": "monatsklar", "9N71QS2JNCVW": "kleinerreparierer", "9NB7QSNC6MJQ": "belegora",
           "9NHXXNR55XT6": "kontor", "9NJN21Z01WPM": "pathrova", "9NRVKF4456H6": "docloft", "9NSDC58HLFRR": "folvane", "9NSRPBK9PL5N": "cogwisp",
           "9NV63LMD4RRV": "scrivolo", "9P6WTFZ3XF96": "safesort", "9PF13FM93XSJ": "speakanchor", "9PGTW423BB1H": "summgarten",
           "9PJV28CQJV8K": "chatbound", "9PL3RT8GS1NX": "plainprint"}
