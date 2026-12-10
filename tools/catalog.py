@@ -164,7 +164,7 @@ def store_link(st, lang):
 
 
 def site_url(site, lang):
-    return site + "en/" if site and lang == "en" and site.startswith((S + "Summgarten", S + "GuteNachtSpielzeug", S + "Scrivolo")) else site
+    return site + "en/" if site and lang == "en" and (site == S + "BankRowCheck/" or site.startswith((S + "Summgarten", S + "GuteNachtSpielzeug", S + "Scrivolo"))) else site
 
 
 def icon(key, name):
