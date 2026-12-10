@@ -9,6 +9,7 @@ S = "https://minh.systems/"
 APPLE = "https://apps.apple.com/app/id"
 MS = "https://apps.microsoft.com/detail/"
 PLAY = "https://play.google.com/store/apps/details?id="
+GUM = "https://michelpicker.gumroad.com/l/"
 
 CATS = [
  ("spiele", "Spiele", "Games"),
@@ -22,40 +23,48 @@ NOTE = {"finanzen": ("Zum Erfassen und Ordnen – keine Finanz- oder Steuerberat
 
 # id, Name, Kategorie, Plattformen, verfügbar?, Website, Stores [(Art, URL)], DE, EN
 APPS = [
- ("shelterfall", "Shelter Fall", "spiele", ["iPhone"], True, "https://shelterfall.minh.systems/", [("apple", APPLE+"6759238842")],
+ ("shelterfall", "Shelter Fall", "spiele", ["iPhone", "Android"], True, "https://shelterfall.minh.systems/", [("apple", APPLE+"6759238842"), ("play", PLAY+"com.minhstudios.shelterfall")],
   "Endzeit-Strategie mit Ereignissen und wachsendem Überlebensdruck.", "Post-apocalyptic strategy with events and rising survival pressure."),
  ("nomad", "Nomad Kitchen Tycoon", "spiele", ["iPhone", "Android"], True, S+"NomadKitchenTycoon/", [("apple", APPLE+"6759504817"), ("play", PLAY+"com.minhstudios.nomadkitchen")],
   "Foodtruck-Management in zwei Städten.", "Food truck management across two cities."),
+ ("kontor", "Kontor", "spiele", ["Windows"], True, S+"Kontor/", [("ms", MS+"9NHXXNR55XT6")],
+  "Hamburg 1600: Handelskontor führen und die Versicherung erfinden.", "Hamburg, 1600: run a trading house and invent insurance."),
  ("ringjahr", "Ringjahr", "spiele", ["iPhone"], False, S+"Ringjahr/", [],
   "Ruhiges Puzzle über Baumringe und Klima.", "A calm puzzle about tree rings and climate."),
  ("signallost", "Signal Lost", "spiele", ["iPhone"], False, S+"SignalLost/", [],
   "Funkstationen bauen und die Verbindung durch die Wildnis wiederherstellen.", "Build relay stations and restore communication across the wilderness."),
- ("cogwisp", "Cogwisp", "spiele", ["Windows"], True, S+"Cogwisp/", [("ms", MS+"9NSRPBK9PL5N")],
+ ("cogwisp", "Cogwisp", "spiele", ["Windows", "Android"], True, S+"Cogwisp/", [("ms", MS+"9NSRPBK9PL5N"), ("play", PLAY+"com.minhstudios.cogwisp")],
   "Entspannte Zahnrad-Rätsel ohne Werbung.", "Relaxing gear puzzles without ads."),
- ("littlekeepings", "Little Keepings", "spiele", ["Windows"], True, S+"LittleKeepings/", [("ms", MS+"9N1WQT29BF8W")],
+ ("littlekeepings", "Little Keepings", "spiele", ["Windows", "Android"], True, S+"LittleKeepings/", [("ms", MS+"9N1WQT29BF8W"), ("play", PLAY+"de.minhstudios.littlekeepings")],
   "Ruhiges Sortierrätsel ohne Zeitdruck.", "A calm sorting puzzle with no timer."),
- ("folvane", "Folvane", "ordnung", ["Windows"], True, S+"Folvane/", [("ms", MS+"9NSDC58HLFRR")],
+ ("folvane", "Folvane", "ordnung", ["Windows"], True, S+"Folvane/", [("ms", MS+"9NSDC58HLFRR"), ("buy", GUM+"folvane?wanted=true", ("Direkt kaufen · 9,99 €", "Buy direct · €9.99"))],
   "Ordner vergleichen, synchronisieren und Backups prüfen – mit Vorschau und Rückgängig.", "Compare and sync folders and check backups – with preview and undo."),
  ("pathrova", "Pathrova", "ordnung", ["Windows"], True, S+"Pathrova/", [("ms", MS+"9NJN21Z01WPM")],
   "Findet zu lange Pfade und ungültige Namen, bevor du nach OneDrive oder SharePoint synchronisierst.", "Finds overly long paths and invalid names before you sync to OneDrive or SharePoint."),
  ("docloft", "Docloft", "ordnung", ["Windows"], True, S+"Docloft/", [("ms", MS+"9NRVKF4456H6")],
   "Verträge, Rechnungen und Schreiben an einem Ort – mit Texterkennung und Fristen, offline.", "Contracts, invoices and letters in one place – with text recognition and deadlines, offline."),
+ ("plainprint", "Plainprint", "ordnung", ["Windows"], True, S+"Plainprint/", [("ms", MS+"9PL3RT8GS1NX")],
+  "Fotos und PDFs direkt an den WLAN-Drucker – ohne Treiber, ohne Hersteller-App, mit Tintenstand und Scannen.", "Photos and PDFs straight to your Wi-Fi printer – no drivers, no manufacturer app, with ink levels and scanning."),
  ("fotokehr", "SafeSort Photos", "ordnung", ["Windows"], True, S+"SafeSort-Photos/", [("ms", MS+"9P6WTFZ3XF96")],
   "Fotos und Videos lokal nach Datum sortieren – Originale bleiben unverändert.", "Sort photos and videos by date, locally – originals stay untouched."),
  ("plauderbuch", "Chatbound", "ordnung", ["Windows"], True, S+"Chatbound/", [("ms", MS+"9PJV28CQJV8K")],
   "Exportierte Chats durchsuchen, zusammenführen und als Buch-PDF setzen – lokal, ohne Konto.", "Search and merge exported chats and set them as a book PDF – local, no account."),
- ("appsweep", "AppSweep", "ordnung", ["Mac"], True, S+"AppSweep/", [],
+ ("appsweep", "AppSweep", "ordnung", ["Mac"], "off", S+"AppSweep/", [("off", None)],
   "Findet Updates für deine Mac-Apps und öffnet die offiziellen Update-Links.", "Finds updates for your Mac apps and opens the official update links."),
- ("diskloom", "DiskLoom", "ordnung", ["Mac"], True, S+"DiskLoom/", [],
+ ("diskloom", "DiskLoom", "ordnung", ["Mac"], True, S+"DiskLoom/", [("buy", GUM+"diskloom?wanted=true", ("Direkt kaufen", "Buy direct"))],
   "Laufwerksgesundheit, Langzeittrends und Time-Machine-Bereitschaft am Mac.", "Drive health, long-term trends and Time Machine readiness on the Mac."),
- ("shotsift", "ShotSift", "ordnung", ["iPhone"], True, S+"ShotSift/", [("apple", APPLE+"6758222349")],
+ ("shotsift", "ShotSift", "ordnung", ["iPhone", "Android"], True, S+"ShotSift/", [("apple", APPLE+"6758222349"), ("play", PLAY+"com.michelpicker.shotsift")],
   "Fotos aufräumen – Duplikate, Screenshots und Serien, alles auf dem Gerät.", "Tidy your photos – duplicates, screenshots and bursts, all on-device."),
  ("erechnung", "E-Rechnung Viewer", "finanzen", ["Windows"], False, S+"erechnung/", [],
   "XRechnung und ZUGFeRD lesbar anzeigen und nach den offiziellen Regeln prüfen, offline.", "View XRechnung and ZUGFeRD invoices and validate them against the official rules, offline."),
+ ("scrivolo", "Scrivolo", "lernen", ["Windows"], True, S+"Scrivolo/", [("ms", MS+"9NV63LMD4RRV")],
+  "Audio und Video offline in Text umwandeln – ohne Cloud, ohne Konto, ohne Abo.", "Turn audio and video into text offline – no cloud, no account, no subscription."),
  ("monatsklar", "Monatsklar", "finanzen", ["Windows"], True, S+"Monatsklar/", [("ms", MS+"9N6JM2J3LC27")],
   "Haushaltsbuch für Windows – offline und ohne Abo.", "Household budget book for Windows – offline, no subscription."),
  ("belegora", "Belegora", "finanzen", ["Windows"], True, S+"belegora/", [("ms", MS+"9NB7QSNC6MJQ")],
   "Belege, Geräte und Garantiefristen an einem Ort, offline.", "Receipts, devices and warranty dates in one place, offline."),
+ ("bankrowcheck", "BankRowCheck", "finanzen", ["Windows"], True, S+"BankRowCheck/", [("ms", MS+"9NBHCBZ02NRZ")],
+  "Liest PDF-Kontoauszüge lokal aus, prüft jede Buchung gegen den laufenden Saldo und exportiert sie als Tabelle.", "Reads PDF bank statements locally, checks every transaction against the running balance and exports it as a spreadsheet."),
  ("tastenflink", "Tenfingo", "lernen", ["Windows"], True, S+"Tenfingo/", [("ms", MS+"9MZKDKG0ZNL6")],
   "Zehnfingerschreiben lernen – Schritt für Schritt, ohne Konto.", "Learn to touch-type – step by step, no account."),
  ("speakanchor", "SpeakAnchor", "lernen", ["Windows"], True, S+"SpeakAnchor/", [("ms", MS+"9PF13FM93XSJ")],
@@ -64,50 +73,50 @@ APPS = [
   "Freundlicher Browser-Trainer für vietnamesischen Alltag.", "A friendly browser trainer for everyday Vietnamese."),
  ("ridgefocus", "RidgeFocus", "lernen", ["iPhone"], True, S+"RidgeFocus/", [("apple", APPLE+"6758014649")],
   "Pomodoro-Timer für konzentriertes Arbeiten und Lernen.", "Pomodoro timer for focused work and study."),
- ("focusledger", "Focusledger", "lernen", ["Mac"], True, S+"Focusledger-Pro/", [],
+ ("focusledger", "Focusledger", "lernen", ["Mac"], True, S+"Focusledger-Pro/", [("buy", GUM+"focusledger?wanted=true", ("Direkt kaufen", "Buy direct"))],
   "Privater Fokus-Timer mit Zielen, Journal und Notizen für den Mac.", "A private focus timer with goals, journal and notes for the Mac."),
- ("nighttalk", "NightTalk", "lernen", ["iPhone"], False, S+"Nighttalk/", [],
-  "Nächtliche Sprachereignisse privat auf dem Gerät festhalten und ansehen.", "Record and review nighttime voice events privately on your device."),
  ("rootling", "Rootling", "lernen", ["iPhone"], True, S+"Rootling/", [("apple", APPLE+"6758851487")],
   "Stecklinge bewurzeln – mit Prognosen und Pflanzentagebuch.", "Root cuttings – with forecasts and a plant journal."),
  ("mushbloom", "MushBloom", "lernen", ["iPhone"], True, "https://mushbloom.minh.systems/", [("apple", APPLE+"6758917023")],
   "Begleiter für die Pilzzucht zu Hause.", "A companion for growing mushrooms at home."),
  ("horsehold", "Horsehold", "lernen", ["iPhone"], True, S+"Stable/", [("apple", APPLE+"6826688753")],
   "Stallbuch fürs Pferd: Pflege, Termine und Dokumente.", "A stable book for your horse: care, appointments and documents."),
- ("summgarten", "Summgarten", "kinder", ["iPhone", "Mac", "Windows", "Android"], True, S+"Summgarten/", [("apple", APPLE+"6824160993"), ("ms", MS+"9PGTW423BB1H"), ("play", PLAY+"de.michelnguyen.klanggarten")],
-  "Singender Garten für Kinder ab 3 – im Microsoft Store als Hum Garden.", "A singing garden for kids 3+ – called Hum Garden in the Microsoft Store."),
- ("reparierer", "Kleiner Reparierer", "kinder", ["Windows"], True, S+"KleinerReparierer/", [("ms", MS+"9N71QS2JNCVW")],
+ ("summgarten", "Summgarten", "kinder", ["iPhone", "Mac", "Windows", "Android"], True, S+"Summgarten/", [("apple", APPLE+"6824160993"), ("play", PLAY+"de.michelnguyen.klanggarten"), ("ms", MS+"9PGTW423BB1H")],
+  "Singender Garten für Kinder von 3 bis 5 – im Microsoft Store als Hum Garden.", "A singing garden for kids aged 3–5 – called Hum Garden in the Microsoft Store."),
+ ("reparierer", "Kleiner Reparierer", "kinder", ["Windows", "Android"], True, S+"KleinerReparierer/", [("ms", MS+"9N71QS2JNCVW"), ("play", PLAY+"de.michelnguyen.kleinerreparierer")],
   "Mit Biber Bruno reparieren, putzen und anmalen – ohne Texte, ohne Scheitern.", "Fix, scrub and paint with Bruno the beaver – no reading, no failing."),
+ ("gutenacht", ("Gute Nacht, Spielzeug", "Good Night, Toys"), "kinder", ["Android"], True, S+"GuteNachtSpielzeug/", [("play", PLAY+"de.michelnguyen.gutenachtspielzeug")],
+  "Ruhiges, interaktives Gute-Nacht-Bilderbuch für Kinder von 3–6 – ohne Lesen, ohne Werbung.", "Calm interactive bedtime picture book for ages 3–6 – no reading, no ads."),
 ]
 
 # Auswahl für den Streifen „Jetzt verfügbar“ auf der Startseite (nur Titel mit Store-Link; die großen Spiele stehen darüber)
 FEATURED = ["shelterfall", "nomad", "cogwisp", "folvane", "monatsklar", "docloft", "shotsift"]
 
 L = {
- "de": dict(all="Alle", ok="Verfügbar", soon="In Arbeit", site="Website",
+ "de": dict(all="Alle", ok="Verfügbar", soon="In Arbeit", off="Derzeit nicht erhältlich", site="Website",
             kicker="Alles aus unserer Werkstatt", h2="Apps &amp; Spiele",
             lead="Kleine, private Werkzeuge und ruhige Spiele für Windows, iPhone, iPad, Android und Mac – ohne Konto, meist offline.",
             filter="Nach Bereich filtern", pfilter="Nach Gerät filtern", pfall="Alle Geräte",
             none="Für diese Auswahl gibt es noch nichts.",
             s_kicker="Apps &amp; Spiele", s_h2="Jetzt verfügbar",
             s_lead="Eine kleine Auswahl. Der ganze Katalog steht auf einer eigenen Seite – mit Filter nach Bereich und Gerät.",
-            s_btn="Alle Apps &amp; Spiele ansehen", s_count="{n} verfügbare Titel für Windows, iPhone, iPad, Android und Mac",
+            s_btn="Alle Apps &amp; Spiele ansehen", s_count="Titel für Windows, iPhone, iPad, Android und Mac",
             title="Apps &amp; Spiele – alle Titel von Minh Nguyen Studios", short="Apps &amp; Spiele – Minh Nguyen Studios",
             desc="Alle Apps und Spiele von Minh Nguyen Studios auf einen Blick – nach Bereich und Gerät filterbar, mit Links zu App Store, Google Play und Microsoft Store."),
- "en": dict(all="All", ok="Available", soon="In the works", site="Website",
+ "en": dict(all="All", ok="Available", soon="In the works", off="Currently unavailable", site="Website",
             kicker="Everything from our workshop", h2="Apps &amp; games",
             lead="Small, private tools and calm games for Windows, iPhone, iPad, Android and Mac – no account, mostly offline.",
             filter="Filter by category", pfilter="Filter by device", pfall="All devices",
             none="Nothing for this selection yet.",
             s_kicker="Apps &amp; games", s_h2="Available now",
             s_lead="A small selection. The full catalogue has its own page – with filters for category and device.",
-            s_btn="See all apps &amp; games", s_count="{n} available titles for Windows, iPhone, iPad, Android and Mac",
+            s_btn="See all apps &amp; games", s_count="Titles for Windows, iPhone, iPad, Android and Mac",
             title="Apps &amp; games – everything from Minh Nguyen Studios", short="Apps &amp; games – Minh Nguyen Studios",
             desc="All apps and games from Minh Nguyen Studios at a glance – filter by category and device, with links to the App Store, Google Play and the Microsoft Store."),
 }
 PF = {"de": {"iPhone": "iPhone &amp; iPad"}, "en": {"iPhone": "iPhone &amp; iPad"}}
 FILTER_PF = ["iPhone", "Android", "Windows", "Mac"]
-ORDER = {"apple": 0, "play": 1, "ms": 2}  # Apple zuerst (Regeln: README), dann Google Play, dann Microsoft
+ORDER = {"apple": 0, "play": 1, "ms": 1, "buy": 2, "off": 2}  # Apple zuerst (Regeln: README), dann die übrigen Stores wie eingetragen, Direktkauf zuletzt
 
 
 def badge(kind, lang):
@@ -125,7 +134,7 @@ def badge(kind, lang):
 
 
 # Kampagnen-ID für Microsoft-Store-Links (Partner Center → Acquisitions), Schema <app>-studio-<sprache>, siehe NeueIdeen/MS_Kampagnen_IDs.md
-MS_CID = {"9MZKDKG0ZNL6": "tenfingo", "9N1WQT29BF8W": "littlekeepings", "9N6JM2J3LC27": "monatsklar", "9N71QS2JNCVW": "kleinerreparierer", "9NB7QSNC6MJQ": "belegora",
+MS_CID = {"9MZKDKG0ZNL6": "tenfingo", "9N1WQT29BF8W": "littlekeepings", "9N6JM2J3LC27": "monatsklar", "9N71QS2JNCVW": "kleinerreparierer", "9NB7QSNC6MJQ": "belegora", "9NBHCBZ02NRZ": "bankrowcheck",
           "9NHXXNR55XT6": "kontor", "9NJN21Z01WPM": "pathrova", "9NRVKF4456H6": "docloft", "9NSDC58HLFRR": "folvane", "9NSRPBK9PL5N": "cogwisp",
           "9NV63LMD4RRV": "scrivolo", "9P6WTFZ3XF96": "safesort", "9PF13FM93XSJ": "speakanchor", "9PGTW423BB1H": "summgarten",
           "9PJV28CQJV8K": "chatbound", "9PL3RT8GS1NX": "plainprint"}
@@ -142,12 +151,20 @@ def store_url(k, u, lang):
 
 
 def store_links(stores, lang):
-    return "".join(f'<a class="badge" href="{store_url(k, u, lang)}" target="_blank" rel="noopener">{badge(k, lang)}</a>'
-                   for k, u in sorted(stores, key=lambda x: ORDER[x[0]]))
+    return "".join(store_link(st, lang) for st in sorted(stores, key=lambda x: ORDER[x[0]]))
+
+
+def store_link(st, lang):
+    k, u = st[0], st[1]
+    if k == "buy":  # Direktkauf (Gumroad), Beschriftung je Sprache
+        return f'<a class="buybtn" href="{u}" target="_blank" rel="noopener">{st[2][lang == "en"]}</a>'
+    if k == "off":  # derzeit nicht erhältlich
+        return f'<span class="buybtn" aria-disabled="true" style="background:#e6e1d8;color:#555;border-color:#bbb">{L[lang]["off"]}</span>'
+    return f'<a class="badge" href="{store_url(k, u, lang)}" target="_blank" rel="noopener">{badge(k, lang)}</a>'
 
 
 def site_url(site, lang):
-    return site + "en/" if site and lang == "en" and site.startswith(S + "Summgarten") else site
+    return site + "en/" if site and lang == "en" and site.startswith((S + "Summgarten", S + "GuteNachtSpielzeug", S + "Scrivolo")) else site
 
 
 def icon(key, name):
@@ -160,11 +177,12 @@ def card(a, lang):
     """Eine Regel für alle Karten: oben Icon, Name, Status, Geräte, Text; darunter über die ganze Kartenbreite
     die Store-Badges in einer Reihe (Apple, Google Play, Microsoft) und in einer eigenen Zeile der Website-Knopf."""
     key, name, cat, pfs, ok, site, stores, de, en = a
+    name = name[lang == "en"] if isinstance(name, tuple) else name
     t = L[lang]
     site = site_url(site, lang)
     title = f'<a href="{site}">{name}</a>' if site else name
     badges = "".join(f'<span class="pf">{PF[lang].get(p, p)}</span>' for p in pfs)
-    st = f'<span class="st ok">{t["ok"]}</span>' if ok else f'<span class="st soon">{t["soon"]}</span>'
+    st = (f'<span class="st soon">{t["off"]}</span>' if ok == "off" else f'<span class="st ok">{t["ok"]}</span>' if ok else f'<span class="st soon">{t["soon"]}</span>')
     go = (f'<div class="stores">{store_links(stores, lang)}</div>' if stores else "") + (f'<a class="more" href="{site}">{t["site"]} →</a>' if site else "")
     return (f'<article class="app{"" if ok else " wip"}" data-cat="{cat}" data-a="{key}" data-pf="{" ".join(pfs)}">{icon(key, name)}'
             f'<div><h3>{title}</h3><div class="badges">{st}{badges}</div><p>{de if lang == "de" else en}</p></div>'
@@ -194,7 +212,7 @@ def catalog(lang):
 
 
 def strip(lang):
-    """Schmaler Streifen „Jetzt verfügbar“ für die Startseite: Icon, Name, ein Store-Badge, Knopf zum Katalog.
+    """Schmaler Streifen „Jetzt verfügbar“ für die Startseite: Icon, Name, alle Store-Badges, Knopf zum Katalog.
     id="apps" bleibt als Sprungziel für alte Links erhalten."""
     t = L[lang]
     by = {a[0]: a for a in APPS}
@@ -204,8 +222,7 @@ def strip(lang):
         if not (ok and stores):
             raise SystemExit(f"FEATURED: {key} ist nicht verfügbar oder hat keinen Store-Link")
         pf = ", ".join(PF[lang].get(p, p) for p in pfs)
-        first = sorted(stores, key=lambda x: ORDER[x[0]])[:1]
-        items.append(f'<div class="nowi">{icon(key, name)}<div><b><a href="{site_url(site, lang)}">{name}</a><small>{pf}</small></b>{store_links(first, lang)}</div></div>')
+        items.append(f'<div class="nowi">{icon(key, name)}<div><b><a href="{site_url(site, lang)}">{name}</a><small>{pf}</small></b>{store_links(stores, lang)}</div></div>')
     n = sum(1 for a in APPS if a[4])
     return (f'<!-- katalog:start -->\n<section id="apps">\n  <div class="head"><div class="reveal"><div class="kicker">{t["s_kicker"]}</div>'
             f'<h2 class="serif">{t["s_h2"]}</h2><p class="lead">{t["s_lead"]}</p></div></div>\n'
@@ -231,6 +248,8 @@ def page(home, lang):
     top = home[:home.index('<header class="hero"')]
     foot = home[home.index("<footer>"):home.index("<script src=")]
     js = re.search(r'<script src="[^"]*site\.js"></script>', home).group(0)
+    gc = re.search(r'<script data-goatcounter=[^>]*></script>', home)  # Besucherzählung wie auf der Startseite
+    js += "\n" + gc.group(0) if gc else ""
     pre = "" if lang == "de" else "../"   # Pfade wie auf der Startseite der Sprache, danach gemeinsam eine Ebene tiefer
     body = catalog(lang).replace('src="img/', f'src="{pre}img/').replace('src="brand/', f'src="{pre}brand/')
     s = top + "<main>\n" + body + "\n</main>\n\n" + foot + js + "\n</body>\n</html>\n"
