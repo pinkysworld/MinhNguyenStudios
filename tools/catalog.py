@@ -29,6 +29,8 @@ APPS = [
   "Foodtruck-Management in zwei Städten.", "Food truck management across two cities."),
  ("kontor", "Kontor", "spiele", ["Windows"], True, S+"Kontor/", [("ms", MS+"9NHXXNR55XT6")],
   "Hamburg 1600: Handelskontor führen und die Versicherung erfinden.", "Hamburg, 1600: run a trading house and invent insurance."),
+ ("tilebastion", "TileBastion", "spiele", ["Windows"], False, S+"tilebastion/", [],
+  "Tower-Defense-Roguelite: Messinggänge legen und mitten in der Welle die Weiche schalten.", "Tower-defense roguelite: lay brass passages and throw a switch mid-wave."),
  ("ringjahr", "Ringjahr", "spiele", ["iPhone"], False, S+"Ringjahr/", [],
   "Ruhiges Puzzle über Baumringe und Klima.", "A calm puzzle about tree rings and climate."),
  ("signallost", "Signal Lost", "spiele", ["iPhone"], False, S+"SignalLost/", [],
