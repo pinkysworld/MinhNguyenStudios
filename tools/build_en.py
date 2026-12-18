@@ -32,8 +32,8 @@ T = [
  ('<span id="sndl">Ton aus</span>', '<span id="sndl">Sound off</span>'),
  # hero
  ('Apps für den Alltag. <em>Spiele für den Feierabend.</em>', 'Everyday apps. <em>Games for after work.</em>'),
- ('Ich bin Minh Nguyen und entwickle Apps und Spiele in Deutschland. Hier findest du Programme für Dateien und Belege, Spiele für Kinder und historische Strategiespiele.',
-  'I’m Minh Nguyen, an independent developer based in Germany. I make tools for files and receipts, games for kids, and strategy games set in the past.'),
+ ('Ich entwickle die Apps und Spiele selbst. Hier findest du Programme für Dateien und Belege, Spiele für Kinder und historische Strategiespiele.',
+  'I develop the apps and games myself. Here you’ll find tools for files and receipts, games for kids, and historical strategy games.'),
  ('href="#spiele">Spiele entdecken</a>', 'href="#spiele">Explore the games</a>'),
  ('href="apps/">Alle Apps &amp; Spiele</a>', 'href="apps/">All apps &amp; games</a>'),
  ('<span>Direkt zu</span>', '<span>Jump to</span>'),
