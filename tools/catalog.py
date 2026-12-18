@@ -29,7 +29,7 @@ APPS = [
   "Foodtruck-Management in zwei Städten.", "Food truck management across two cities."),
  ("kontor", "Kontor", "spiele", ["Windows"], True, S+"Kontor/", [("ms", MS+"9NHXXNR55XT6")],
   "Hamburg 1600: Handelskontor führen und die Versicherung erfinden.", "Hamburg, 1600: run a trading house and invent insurance."),
- ("tilebastion", "TileBastion", "spiele", ["Windows"], False, S+"tilebastion/", [],
+ ("tilebastion", "TileBastion", "spiele", ["Windows"], True, S+"tilebastion/", [("ms", MS+"9P6Z8G17C1JF")],
   "Tower-Defense-Roguelite: Messinggänge legen und mitten in der Welle die Weiche schalten.", "Tower-defense roguelite: lay brass passages and throw a switch mid-wave."),
  ("ringjahr", "Ringjahr", "spiele", ["iPhone"], False, S+"Ringjahr/", [],
   "Ruhiges Puzzle über Baumringe und Klima.", "A calm puzzle about tree rings and climate."),
@@ -92,7 +92,7 @@ APPS = [
 ]
 
 # Auswahl für den Streifen „Jetzt verfügbar“ auf der Startseite (nur Titel mit Store-Link; die großen Spiele stehen darüber)
-FEATURED = ["shelterfall", "nomad", "cogwisp", "folvane", "monatsklar", "docloft", "shotsift"]
+FEATURED = ["shelterfall", "nomad", "cogwisp", "tilebastion", "folvane", "monatsklar", "docloft", "shotsift"]
 
 L = {
  "de": dict(all="Alle", ok="Verfügbar", soon="In Arbeit", off="Derzeit nicht erhältlich", site="Website",
@@ -136,7 +136,7 @@ def badge(kind, lang):
 
 
 # Kampagnen-ID für Microsoft-Store-Links (Partner Center → Acquisitions), Schema <app>-studio-<sprache>, siehe NeueIdeen/MS_Kampagnen_IDs.md
-MS_CID = {"9MZKDKG0ZNL6": "tenfingo", "9N1WQT29BF8W": "littlekeepings", "9N6JM2J3LC27": "monatsklar", "9N71QS2JNCVW": "kleinerreparierer", "9NB7QSNC6MJQ": "belegora", "9NBHCBZ02NRZ": "bankrowcheck",
+MS_CID = {"9P6Z8G17C1JF": "tilebastion", "9MZKDKG0ZNL6": "tenfingo", "9N1WQT29BF8W": "littlekeepings", "9N6JM2J3LC27": "monatsklar", "9N71QS2JNCVW": "kleinerreparierer", "9NB7QSNC6MJQ": "belegora", "9NBHCBZ02NRZ": "bankrowcheck",
           "9NHXXNR55XT6": "kontor", "9NJN21Z01WPM": "pathrova", "9NRVKF4456H6": "docloft", "9NSDC58HLFRR": "folvane", "9NSRPBK9PL5N": "cogwisp",
           "9NV63LMD4RRV": "scrivolo", "9P6WTFZ3XF96": "safesort", "9PF13FM93XSJ": "speakanchor", "9PGTW423BB1H": "summgarten",
           "9PJV28CQJV8K": "chatbound", "9PL3RT8GS1NX": "plainprint"}
