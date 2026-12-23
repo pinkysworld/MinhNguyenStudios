@@ -372,3 +372,12 @@ nav ul a[aria-current]{color:var(--paper)}
 .buybtn:hover{background:#ffa6ee}
 .buybtn:focus-visible{outline:2px solid var(--bronze2);outline-offset:3px}
 .nowi .buybtn{margin-left:10px}
+
+/* Steam-Logo: Valve-Vorgaben – unverändert, mind. 50 px hoch, frei stehend */
+.steam-logo{display:block;width:max-content;line-height:0;margin:20px 0}
+.steam-logo img{display:block;height:52px;width:auto}
+.steam-logo:focus-visible{outline:2px solid currentColor;outline-offset:6px}
+.steam-logo .on-light{display:none}
+[data-theme="light"] .steam-logo .on-light{display:block}
+[data-theme="light"] .steam-logo .on-dark{display:none}
+@media (prefers-color-scheme:light){html:not([data-theme="dark"]) .steam-logo .on-light{display:block}html:not([data-theme="dark"]) .steam-logo .on-dark{display:none}}
