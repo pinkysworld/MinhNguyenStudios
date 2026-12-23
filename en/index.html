@@ -34,7 +34,8 @@
 <link rel="preload" href="../fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts.css">
 <link rel="stylesheet" href="../site.css">
-<style>.mark .glow{filter:url(#glow)}</style>
+<style>.mark .glow{filter:url(#glow)}.feature[id]{scroll-margin-top:120px}
+</style>
 </head>
 <body>
 <a class="skip" href="#spiele">Skip to content</a>
@@ -87,7 +88,7 @@
     <div class="chips reveal" id="wf" role="group" aria-label="Filter"><button class="chip on" data-f="all" aria-pressed="true">All</button><button class="chip" data-f="kids" aria-pressed="false">For kids</button><button class="chip" data-f="strat" aria-pressed="false">Strategy &amp; history</button></div>
   </div>
 
-  <article class="feature reveal" data-mood="#4f9d63" data-moment="summgarten" data-video="../video/summgarten.mp4" data-cat="kids">
+  <article id="summgarten" class="feature reveal" data-mood="#4f9d63" data-moment="summgarten" data-video="../video/summgarten.mp4" data-cat="kids">
     <div class="media"><div class="frame"><img src="../img/summgarten.webp" alt="Summgarten – the singing garden with creatures on the flower beds" loading="lazy"></div><img class="shot2" src="../img/summgarten-shot.webp" alt="" width="900" height="415" decoding="async" loading="lazy"></div>
     <div>
       <span class="status">On the App Store, Microsoft Store &amp; Google Play</span>
@@ -98,7 +99,7 @@
     </div>
   </article>
 
-  <article class="feature reveal" data-mood="#d9832f" data-moment="reparierer" data-cat="kids">
+  <article id="kleiner-reparierer" class="feature reveal" data-mood="#d9832f" data-moment="reparierer" data-cat="kids">
     <div class="media"><div class="frame"><img src="../img/reparierer.webp" alt="Bruno the beaver celebrates a repaired bike" loading="lazy"></div><img class="shot2" src="../img/reparierer-shot.webp" alt="" width="1100" height="619" decoding="async" loading="lazy"></div>
     <div>
       <span class="status">On the Microsoft Store &amp; Google Play</span>
@@ -109,7 +110,7 @@
     </div>
   </article>
 
-  <article class="feature reveal" data-mood="#3d4f9f" data-moment="gutenacht" data-video="../video/gutenacht.mp4" data-cat="kids">
+  <article id="gute-nacht-spielzeug" class="feature reveal" data-mood="#3d4f9f" data-moment="gutenacht" data-video="../video/gutenacht.mp4" data-cat="kids">
     <div class="media"><div class="frame"><img src="../img/gutenacht.webp" alt="Good Night, Toys – toys in a child’s room in the evening" loading="lazy"></div></div>
     <div>
       <span class="status">On Google Play</span>
@@ -120,7 +121,7 @@
     </div>
   </article>
 
-  <article class="feature reveal" data-mood="#c98a2e" data-moment="kontor" data-video="../video/kontor.mp4" data-cat="strat">
+  <article id="kontor" class="feature reveal" data-mood="#c98a2e" data-moment="kontor" data-video="../video/kontor.mp4" data-cat="strat">
     <div class="media"><div class="frame"><img src="../img/kontor.webp" alt="Kontor – a Hamburg trading house around 1600" loading="lazy"></div><img class="shot2" src="../img/kontor-shot.webp" alt="" width="1100" height="688" decoding="async" loading="lazy"></div>
     <div>
       <span class="status">On the Microsoft Store · demo on Steam</span>
@@ -131,7 +132,7 @@
     </div>
   </article>
 
-  <article class="feature reveal" data-mood="#3f9c94" data-moment="germ" data-cat="strat">
+  <article id="germ-theory" class="feature reveal" data-mood="#3f9c94" data-moment="germ" data-cat="strat">
     <div class="media"><div class="frame"><img src="../img/germ-shot.webp" alt="Germ Theory – cutaway of a hospital ward" loading="lazy"></div><img class="shot2" src="../img/germ.webp" alt="" width="920" height="430" decoding="async" loading="lazy"></div>
     <div>
       <span class="status review">Coming to Steam · 2027</span>
@@ -142,7 +143,7 @@
     </div>
   </article>
 
-  <article class="feature reveal" data-mood="#2f6fd0" data-moment="breach" data-cat="strat">
+  <article id="breach-inc" class="feature reveal" data-mood="#2f6fd0" data-moment="breach" data-cat="strat">
     <div class="media"><div class="frame"><img src="../img/breach.webp" alt="Breach Inc. – a basement IT security office at night" loading="lazy" style="object-position:75% 50%"></div><img class="shot2" src="../img/breach-shot.webp" alt="" width="900" height="563" decoding="async" loading="lazy"></div>
     <div>
       <span class="status review">Free demo on Steam · coming September 2027</span>
@@ -152,7 +153,7 @@
       <div class="links"><a class="btn primary" href="https://store.steampowered.com/app/5625030/?l=english" target="_blank" rel="noopener">Wishlist on Steam →</a><a class="btn ghost" href="https://minh.systems/BreachInc/" target="_blank" rel="noopener">Visit the website →</a></div>
     </div>
   </article>
-  <article class="feature reveal" data-mood="#8a6a3c" data-cat="strat">
+  <article id="nadias-erbe" class="feature reveal" data-mood="#8a6a3c" data-cat="strat">
     <div class="media"><div class="frame"><img src="../img/nadiaserbe.webp" alt="Nadia's Legacy – the market in Haven at night, captured from the prototype" loading="lazy" style="object-position:50% 50%"></div><img class="shot2" src="../img/nadiaserbe-shot.webp" alt="" width="900" height="459" decoding="async" loading="lazy"></div>
     <div>
       <span class="status prod">In development</span>
@@ -162,7 +163,7 @@
       <a class="novel" href="https://amzn.eu/d/0gZ5jtFL" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;margin:16px 0 4px;text-decoration:none;color:inherit"><img src="../img/nadia-roman-cover.webp" alt="Book cover of Nadia’s Adventures in the New World by Michel Nguyen" width="64" height="102" loading="lazy" style="width:64px;height:auto;border-radius:3px;box-shadow:0 4px 14px rgba(0,0,0,.25)"><span><span class="meta" style="display:block;margin:0">Loosely based on the novel <i>Nadia’s Adventures in the New World</i> by Michel Nguyen</span><span style="font-weight:600">See the book on Amazon →</span></span></a>
     </div>
   </article>
-  <article class="feature reveal" data-mood="#d8643a" data-cat="strat">
+  <article id="sovereign-rig" class="feature reveal" data-mood="#d8643a" data-cat="strat">
     <div class="media"><div class="frame"><img src="../img/sovereignrig.webp" alt="Sovereign Rig – a colourfully built-up oil platform as a micronation at sunset" loading="lazy" style="object-position:50% 40%"></div><img class="shot2" src="../img/sovereignrig-shot.webp" alt="" width="887" height="415" decoding="async" loading="lazy"></div>
     <div>
       <span class="status prod">In development</span>
@@ -172,7 +173,7 @@
     </div>
   </article>
 
-  <article class="feature reveal" data-mood="#a8452f" data-cat="strat">
+  <article id="lancet-linen" class="feature reveal" data-mood="#a8452f" data-cat="strat">
     <div class="media"><div class="frame"><img src="../img/lancetlinen-hero.webp" alt="Lancet &amp; Linen – a barber-surgeon in his bathhouse in the year 1382" loading="lazy" style="object-position:70% 50%"></div><img class="shot2" src="../img/lancetlinen.webp" alt="" width="960" height="600" decoding="async" loading="lazy"></div>
     <div>
       <span class="status review">Free demo on Steam · coming July 2027</span>
@@ -183,7 +184,7 @@
     </div>
   </article>
 
-  <article class="feature reveal" data-mood="#2a7fb0" data-flood data-cat="strat">
+  <article id="brinehold" class="feature reveal" data-mood="#2a7fb0" data-flood data-cat="strat">
     <div class="media"><div class="frame"><img src="../img/brinehold.webp" alt="Brinehold – a North Sea island with dike and ferry as a storm gathers" loading="lazy" style="object-position:50% 50%"></div><img class="shot2" src="../img/brinehold-shot.webp" alt="" width="900" height="562" decoding="async" loading="lazy"></div>
     <div>
       <span class="status prod">In development</span>
@@ -193,7 +194,7 @@
     </div>
   </article>
 
-  <article class="feature reveal" data-mood="#6f8a3c" data-cat="strat">
+  <article id="maladoro" class="feature reveal" data-mood="#6f8a3c" data-cat="strat">
     <div class="media"><div class="frame"><img src="../img/maladoro.webp" alt="Maladoro – a chateau turned luxury clinic in the Alps" loading="lazy" style="object-position:50% 40%"></div><img class="shot2" src="../img/maladoro-shot.webp" alt="" width="900" height="562" decoding="async" loading="lazy"></div>
     <div>
       <span class="status prod">Prototype</span>
@@ -203,7 +204,7 @@
     </div>
   </article>
 
-<article class="feature reveal" data-mood="#b8873a" data-cat="strat">
+<article id="tilebastion" class="feature reveal" data-mood="#b8873a" data-cat="strat">
     <div class="media"><div class="frame"><img src="../img/tilebastion.webp" alt="TileBastion – brass passages, towers and a floating bastion at night" loading="lazy" style="object-position:50% 50%"></div><img class="shot2" src="../img/tilebastion-shot-en.webp" alt="" width="900" height="506" decoding="async" loading="lazy"></div>
     <div>
       <span class="status">On the Microsoft Store</span>
