@@ -49,6 +49,7 @@ T = [
  ('<img src="brand/badges/google-play-de.svg" alt="Jetzt bei Google Play" width="148" height="44">', '<img src="brand/badges/google-play-en.svg" alt="Get it on Google Play" width="148" height="44">'),
  ('https://play.google.com/store/apps/details?id=de.michelnguyen.klanggarten&amp;hl=de', 'https://play.google.com/store/apps/details?id=de.michelnguyen.klanggarten&amp;hl=en'),
  ('©2026 Valve Corporation. Steam und das Steam-Logo sind Marken und/oder eingetragene Marken der Valve Corporation in den USA und/oder anderen Ländern.', '©2026 Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries.'),
+ ('aria-label="Germ Theory auf Steam"', 'aria-label="Germ Theory on Steam"'),
  ('aria-label="Kontor auf Steam"', 'aria-label="Kontor on Steam"'),
  ('aria-label="Breach Inc. auf Steam"', 'aria-label="Breach Inc. on Steam"'),
  ('aria-label="Lancet &amp; Linen auf Steam"', 'aria-label="Lancet &amp; Linen on Steam"'),
