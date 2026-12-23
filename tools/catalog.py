@@ -31,8 +31,6 @@ APPS = [
   "Hamburg 1600: Handelskontor führen und die Versicherung erfinden.", "Hamburg, 1600: run a trading house and invent insurance."),
  ("tilebastion", "TileBastion", "spiele", ["Windows"], True, S+"tilebastion/", [("ms", MS+"9P6Z8G17C1JF")],
   "Tower-Defense-Roguelite: Messinggänge legen und mitten in der Welle die Weiche schalten.", "Tower-defense roguelite: lay brass passages and throw a switch mid-wave."),
- ("ringjahr", "Ringjahr", "spiele", ["iPhone"], False, S+"Ringjahr/", [],
-  "Ruhiges Puzzle über Baumringe und Klima.", "A calm puzzle about tree rings and climate."),
  ("signallost", "Signal Lost", "spiele", ["iPhone"], False, S+"SignalLost/", [],
   "Funkstationen bauen und die Verbindung durch die Wildnis wiederherstellen.", "Build relay stations and restore communication across the wilderness."),
  ("cogwisp", "Cogwisp", "spiele", ["Windows", "Android"], True, S+"Cogwisp/", [("ms", MS+"9NSRPBK9PL5N"), ("play", PLAY+"com.minhstudios.cogwisp")],
