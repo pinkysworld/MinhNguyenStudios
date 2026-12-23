@@ -1,7 +1,7 @@
 """App- und Spielekatalog – eine Datenquelle für DE und EN, für Startseite und Katalogseite.
 python3 tools/catalog.py schreibt den Streifen „Jetzt verfügbar“ in index.html (zwischen den katalog-Markern)
 und baut die Katalogseite apps/index.html; tools/build_en.py baut daraus en/index.html und en/apps/index.html.
-Store-Links nur eintragen, wenn die Store-Seite live ist (alle Stores geprüft 09.11.2026, Docloft und SafeSort Photos 16.11.2026, siehe docs/LIVE_STATUS.md)."""
+Store-Links nur eintragen, wenn die Store-Seite live ist (alle Stores zuletzt geprüft 23.12.2026, siehe docs/LIVE_STATUS.md)."""
 import os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://minh.systems/MinhNguyenStudios/"
@@ -23,8 +23,8 @@ NOTE = {"finanzen": ("Zum Erfassen und Ordnen – keine Finanz- oder Steuerberat
 
 # id, Name, Kategorie, Plattformen, verfügbar?, Website, Stores [(Art, URL)], DE, EN
 APPS = [
- ("shelterfall", "Shelter Fall", "spiele", ["iPhone", "Android"], True, "https://shelterfall.minh.systems/", [("apple", APPLE+"6759238842"), ("play", PLAY+"com.minhstudios.shelterfall")],
-  "Endzeit-Strategie mit Ereignissen und wachsendem Überlebensdruck.", "Post-apocalyptic strategy with events and rising survival pressure."),
+ ("shelterfall", "Brinkhold", "spiele", ["iPhone", "Android"], True, "https://shelterfall.minh.systems/", [("apple", APPLE+"6759238842"), ("play", PLAY+"com.minhstudios.shelterfall")],
+  "Endzeit-Strategie mit Ereignissen und wachsendem Überlebensdruck (früher Shelter Fall).", "Post-apocalyptic strategy with events and rising survival pressure (formerly Shelter Fall)."),
  ("nomad", "Nomad Kitchen Tycoon", "spiele", ["iPhone", "Android"], True, S+"NomadKitchenTycoon/", [("apple", APPLE+"6759504817"), ("play", PLAY+"com.minhstudios.nomadkitchen")],
   "Foodtruck-Management in zwei Städten.", "Food truck management across two cities."),
  ("kontor", "Kontor", "spiele", ["Windows"], True, S+"Kontor/", [("ms", MS+"9NHXXNR55XT6")],
@@ -51,6 +51,8 @@ APPS = [
   "Fotos und Videos lokal nach Datum sortieren – Originale bleiben unverändert.", "Sort photos and videos by date, locally – originals stay untouched."),
  ("plauderbuch", "Chatbound", "ordnung", ["Windows"], True, S+"Chatbound/", [("ms", MS+"9PJV28CQJV8K")],
   "Exportierte Chats durchsuchen, zusammenführen und als Buch-PDF setzen – lokal, ohne Konto.", "Search and merge exported chats and set them as a book PDF – local, no account."),
+ ("scrivlens", "Scrivlens", "ordnung", ["Windows"], True, S+"Scrivlens/", [("ms", MS+"9MVDTXHP98R1")],
+  "Scrivener-Projekte unter Windows lesen, durchsuchen und nach DOCX, PDF, Markdown oder HTML exportieren – nur lesend, lokal.", "Read and search Scrivener projects on Windows and export them to DOCX, PDF, Markdown or HTML – read-only, local."),
  ("appsweep", "AppSweep", "ordnung", ["Mac"], "off", S+"AppSweep/", [("off", None)],
   "Findet Updates für deine Mac-Apps und öffnet die offiziellen Update-Links.", "Finds updates for your Mac apps and opens the official update links."),
  ("diskloom", "DiskLoom", "ordnung", ["Mac"], True, S+"DiskLoom/", [("buy", GUM+"diskloom?wanted=true", ("Direkt kaufen", "Buy direct"))],
@@ -71,6 +73,8 @@ APPS = [
   "Zehnfingerschreiben lernen – Schritt für Schritt, ohne Konto.", "Learn to touch-type – step by step, no account."),
  ("speakanchor", "SpeakAnchor", "lernen", ["Windows"], True, S+"SpeakAnchor/", [("ms", MS+"9PF13FM93XSJ")],
   "Teleprompter mit Redner-Timer, beim Teilen in Teams, Zoom und OBS nicht zu sehen.", "Teleprompter with speaker timer, not visible when sharing in Teams, Zoom or OBS."),
+ ("tasknook", "Tasknook", "lernen", ["Windows"], True, S+"Tasknook/", [("ms", MS+"9ND7XPC6CC7Q")],
+  "Aufgabenliste mit Listen, Mein Tag, Schritten und Wiederholungen – offline, ohne Konto.", "To-do list with lists, My Day, steps and repeats – offline, no account."),
  ("vietnamese", "Chào nhà", "lernen", ["Browser"], True, S+"VietnameseTrainer/", [],
   "Freundlicher Browser-Trainer für vietnamesischen Alltag.", "A friendly browser trainer for everyday Vietnamese."),
  ("ridgefocus", "RidgeFocus", "lernen", ["iPhone"], True, S+"RidgeFocus/", [("apple", APPLE+"6758014649")],
@@ -80,11 +84,11 @@ APPS = [
  ("rootling", "Rootling", "lernen", ["iPhone"], True, S+"Rootling/", [("apple", APPLE+"6758851487")],
   "Stecklinge bewurzeln – mit Prognosen und Pflanzentagebuch.", "Root cuttings – with forecasts and a plant journal."),
  ("mushbloom", "MushBloom", "lernen", ["iPhone"], True, "https://mushbloom.minh.systems/", [("apple", APPLE+"6758917023")],
-  "Begleiter für die Pilzzucht zu Hause.", "A companion for growing mushrooms at home."),
+  "Begleiter für die Pilzzucht zu Hause – kostenlos, Premium optional als Abo oder Einmalkauf.", "A companion for growing mushrooms at home – free, with optional Premium as a subscription or one-time purchase."),
  ("horsehold", "Horsehold", "lernen", ["iPhone"], True, S+"Stable/", [("apple", APPLE+"6826688753")],
   "Stallbuch fürs Pferd: Pflege, Termine und Dokumente.", "A stable book for your horse: care, appointments and documents."),
  ("summgarten", "Summgarten", "kinder", ["iPhone", "Mac", "Windows", "Android"], True, S+"Summgarten/", [("apple", APPLE+"6824160993"), ("play", PLAY+"de.michelnguyen.klanggarten"), ("ms", MS+"9PGTW423BB1H")],
-  "Singender Garten für Kinder von 3 bis 5 – im Microsoft Store als Hum Garden.", "A singing garden for kids aged 3–5 – called Hum Garden in the Microsoft Store."),
+  "Singender Garten für Kinder von 3 bis 5.", "A singing garden for kids aged 3–5."),
  ("reparierer", "Kleiner Reparierer", "kinder", ["Windows", "Android"], True, S+"KleinerReparierer/", [("ms", MS+"9N71QS2JNCVW"), ("play", PLAY+"de.michelnguyen.kleinerreparierer")],
   "Mit Biber Bruno reparieren, putzen und anmalen – ohne Texte, ohne Scheitern.", "Fix, scrub and paint with Bruno the beaver – no reading, no failing."),
  ("gutenacht", ("Gute Nacht, Spielzeug", "Good Night, Toys"), "kinder", ["Android"], True, S+"GuteNachtSpielzeug/", [("play", PLAY+"de.michelnguyen.gutenachtspielzeug")],
@@ -129,14 +133,14 @@ def badge(kind, lang):
         return f'<img src="brand/badges/google-play-{lang}.svg" alt="{alt}" width="148" height="44" loading="lazy">'
     if kind == "apple":
         src, w, alt = f"brand/badges/app-store-{lang}.svg", 132, {"de": "Laden im App Store", "en": "Download on the App Store"}[lang]
-    else:  # Microsoft-Badge bleibt bei Microsoft gehostet
-        src, w, alt = (("https://get.microsoft.com/images/de%20dark.svg", 183, "Download im Microsoft Store") if lang == "de"
-                       else ("https://get.microsoft.com/images/en-us%20dark.svg", 161, "Get it from Microsoft"))
+    else:  # Offizielles Microsoft-Badge, unverändert von get.microsoft.com geladen und lokal abgelegt
+        src, w, alt = ((f"brand/badges/microsoft-store-de.svg", 183, "Download im Microsoft Store") if lang == "de"
+                       else (f"brand/badges/microsoft-store-en.svg", 161, "Get it from Microsoft"))
     return f'<img src="{src}" alt="{alt}" width="{w}" height="44" loading="lazy">'
 
 
 # Kampagnen-ID für Microsoft-Store-Links (Partner Center → Acquisitions), Schema <app>-studio-<sprache>, siehe NeueIdeen/MS_Kampagnen_IDs.md
-MS_CID = {"9P6Z8G17C1JF": "tilebastion", "9MZKDKG0ZNL6": "tenfingo", "9N1WQT29BF8W": "littlekeepings", "9N6JM2J3LC27": "monatsklar", "9N71QS2JNCVW": "kleinerreparierer", "9NB7QSNC6MJQ": "belegora", "9NBHCBZ02NRZ": "bankrowcheck",
+MS_CID = {"9P6Z8G17C1JF": "tilebastion", "9ND7XPC6CC7Q": "tasknook", "9MVDTXHP98R1": "scrivlens", "9MZKDKG0ZNL6": "tenfingo", "9N1WQT29BF8W": "littlekeepings", "9N6JM2J3LC27": "monatsklar", "9N71QS2JNCVW": "kleinerreparierer", "9NB7QSNC6MJQ": "belegora", "9NBHCBZ02NRZ": "bankrowcheck",
           "9NHXXNR55XT6": "kontor", "9NJN21Z01WPM": "pathrova", "9NRVKF4456H6": "docloft", "9NSDC58HLFRR": "folvane", "9NSRPBK9PL5N": "cogwisp",
           "9NV63LMD4RRV": "scrivolo", "9P6WTFZ3XF96": "safesort", "9PF13FM93XSJ": "speakanchor", "9PGTW423BB1H": "summgarten",
           "9PJV28CQJV8K": "chatbound", "9PL3RT8GS1NX": "plainprint"}
@@ -257,7 +261,7 @@ def page(home, lang):
     s = top + "<main>\n" + body + "\n</main>\n\n" + foot + js + "\n</body>\n</html>\n"
     # nur für die Startseite nötig: Stimmung, Glühwürmchen, Ton, Logo-Filter
     for pat in (r'<div id="mood"[^>]*></div>\n', r'<canvas id="fx"[^>]*></canvas>\n', r'\s*<button class="snd" id="snd".*?</button>',
-                r'<style>\.mark \.glow\{[^<]*</style>\n', r'<link rel="preconnect" href="https://get\.microsoft\.com" crossorigin>\n'):
+                r'<style>\.mark \.glow\{[^<]*</style>\n'):
         s = sub1(pat, "", s)
     s = sub1(r'<a class="skip" href="#spiele">', '<a class="skip" href="@apps">', s)
     s = re.sub(r'\b(src|href)="(?!https?:|mailto:|data:|#|@)([^"]*)"', r'\1="../\2"', s)

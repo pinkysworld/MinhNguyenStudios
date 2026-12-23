@@ -1,4 +1,14 @@
-# Live-Status der Apps und Spiele (geprüft 09.11.2026)
+# Live-Status der Apps und Spiele
+
+## Nachtrag 23.12.2026 (gleiche Prüfwege, dazu Steam-API `store.steampowered.com/api/appdetails`)
+
+- **Microsoft Store, alle Katalog-IDs live** (Titel und Listenpreise DE am 23.12. abgefragt). Neu live und aufgenommen: **Tasknook** (9ND7XPC6CC7Q), **Scrivlens** (9MVDTXHP98R1). Plainprint- und SafeSort-Update laut Studio noch in der Zertifizierung: nur die bereits öffentliche Version ist verlinkt, kein Update genannt. Summgarten heißt im Store jetzt „Summgarten“ (Hinweis „Hum Garden“ entfernt).
+- **Nicht öffentlich, daher nicht aufgenommen:** CrateMend, Groovecast, Hutchbook, Stampleaf, WingRibStudio, GartenBastion/Petalinos und die übrigen IDs 9NK1Q043XHV2, 9P32R76H33NL, 9P60RDKT4T1R, 9PF68L4JDNGM, 9PP1PKQTHFZW, 9PPBHL6S9BHM, 9NJV7QGLXB41 (Katalogabfrage DE und US ohne Treffer).
+- **App Store:** Shelter Fall heißt jetzt **Brinkhold** (App Store und Google Play). MushBloom 1.3.0: kostenlos, Premium als Abo oder Einmalkauf.
+- **Steam (öffentlich angezeigt):** Kontor 3. Quartal 2027 mit Demo, Lancet & Linen Juli 2027 mit Demo, Breach Inc. September 2027 mit Demo, Germ Theory 2027 ohne Demo.
+- Microsoft-Badges jetzt lokal unter `brand/badges/microsoft-store-{de,en}.svg` (unverändert von get.microsoft.com).
+
+## Stand 09.11.2026
 
 Geprüft wurde nur öffentlich Erreichbares. Ein Store-Badge steht auf der Seite nur bei Status „live“.
 
