@@ -381,3 +381,13 @@ nav ul a[aria-current]{color:var(--paper)}
 [data-theme="light"] .steam-logo .on-light{display:block}
 [data-theme="light"] .steam-logo .on-dark{display:none}
 @media (prefers-color-scheme:light){html:not([data-theme="dark"]) .steam-logo .on-light{display:block}html:not([data-theme="dark"]) .steam-logo .on-dark{display:none}}
+
+/* Trailer: Knopf auf dem Spielbild und großes Fenster */
+.film-knopf{position:absolute;right:14px;top:14px;z-index:6;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px 8px 12px;border:0;border-radius:999px;background:#e2b874;color:#0e1312;font:700 .95rem Inter,sans-serif;cursor:pointer;box-shadow:0 8px 26px #0008;transition:transform .2s,background .2s}
+.film-knopf svg{width:26px;height:26px;fill:currentColor}
+.film-knopf:hover{transform:scale(1.05);background:#f0cd90}
+.frame.play .film-knopf{display:none}
+.kino{width:min(1280px,96vw,calc(88vh*16/9));max-width:none;margin:auto;padding:0;border:0;background:none;overflow:visible}
+.kino::backdrop{background:#060908eb}
+.kino video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;box-shadow:0 40px 120px #000}
+.kino-zu{position:absolute;right:0;top:-52px;width:44px;height:44px;border:1px solid #ffffff55;border-radius:50%;background:#0e1312;color:#f4f2ed;font:400 1.6rem/1 Inter,sans-serif;cursor:pointer}

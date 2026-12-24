@@ -38,7 +38,7 @@ T = [
  ('href="apps/">Alle Apps &amp; Spiele</a>', 'href="apps/">All apps &amp; games</a>'),
  ('<span>Direkt zu</span>', '<span>Jump to</span>'),
  # featured
- ('<div class="kicker">Aus der Werkstatt</div><h2 class="serif">Zwölf Welten, an denen wir bauen</h2>', '<div class="kicker">From the workshop</div><h2 class="serif">Twelve worlds we’re building</h2>'),
+ ('<div class="kicker">Aus der Werkstatt</div><h2 class="serif">Dreizehn Welten, an denen wir bauen</h2>', '<div class="kicker">From the workshop</div><h2 class="serif">Thirteen worlds we’re building</h2>'),
  ('Veröffentlicht oder mitten in der Produktion – das ist, woran wir gerade mit ganzem Herzen arbeiten.', 'Released or deep in production – this is what we’re pouring our hearts into right now.'),
  ('>Alle</button>', '>All</button>'), ('>Für Kinder</button>', '>For kids</button>'), ('>Strategie &amp; Geschichte</button>', '>Strategy &amp; history</button>'),
  ('alt="Summgarten – der singende Garten mit Figuren auf den Beeten"', 'alt="Summgarten – the singing garden with creatures on the flower beds"'),
@@ -106,6 +106,12 @@ T = [
  ('img/tilebastion-shot.webp', 'img/tilebastion-shot-en.webp'),
  ('Lege Messinggänge und schalte mitten in der Welle die Weiche, um den Schwarm erneut an deinen Türmen vorbeizulenken. Drei Plättchen und bis zu zwei Bauzüge vor jeder Welle, zwölf Nachtwellen, vier Bastionen.', 'Lay brass passages, then throw a switch mid-wave to send the swarm past your towers again. Three tiles and up to two building moves before each wave, 12 night waves, 4 bastions.'),
  ('href="https://minh.systems/tilebastion/de.html" target="_blank" rel="noopener">Zur Website →', 'href="https://minh.systems/tilebastion/" target="_blank" rel="noopener">Visit the website →'),
+ ('alt="Nine Boughs – Dörfer auf schwebenden Inseln rund um einen riesigen Baum"', 'alt="Nine Boughs – villages on floating islands around a giant tree"'),
+ ('Gemütliches Aufbauspiel · PC', 'Cosy builder · PC'),
+ ('An einem riesigen Baum hängen sechs kleine Welten, und keine überlebt allein. Du baust Dörfer auf schwebenden Inseln und schickst Waren über die Äste. Fehlt einer Welt etwas, verliert sie ihre Farbe. Und am Ende kommt der Fimbulwinter.', 'Six small worlds hang from one giant tree, and none of them survives alone. Build villages on floating islands and send goods along the boughs. A world that goes without loses its colour. And in the end, the Fimbulwinter comes.'),
+ ('href="https://minh.systems/NineBoughs/?lang=de" target="_blank" rel="noopener">Zur Website →', 'href="https://minh.systems/NineBoughs/?lang=en" target="_blank" rel="noopener">Visit the website →'),
+ ("aria-label=\"Schließen\"", "aria-label=\"Close\""),
+ ("'Trailer ansehen: '", "'Watch trailer: '"),
  ('<span class="status prod">Prototyp</span>', '<span class="status prod">Prototype</span>'),
  ('Satirische Klinik-Aufbausimulation · PC', 'Satirical clinic builder · PC'),
  ('In deiner Alpenklinik gibt es Behandlungen gegen Yachtnacken und Erbschaftsmüdigkeit. Du entscheidest, welche Beschwerden in die Akte kommen, was die Kur kostet und wie viel davon du dem Prüfer erklären kannst.', 'At your clinic in the Alps, even yacht neck and inheritance fatigue can earn a course of treatment. Decide what to put in the file, what to bill and how much of it you can explain to the inspector.'),
@@ -174,7 +180,7 @@ T = [
 ]
 
 PATHS = [('src="brand/badges/', 'src="../brand/badges/'), ('src="img/', 'src="../img/'), ('src="brand/', 'src="../brand/'), ('href="brand/', 'href="../brand/'),
-         ('href="fonts.css"', 'href="../fonts.css"'), ('href="site.css?v=2"', 'href="../site.css?v=2"'), ('src="site.js"', 'src="../site.js"'), ('href="fonts/', 'href="../fonts/'), ('data-video="video/', 'data-video="../video/')]
+         ('href="fonts.css"', 'href="../fonts.css"'), ('href="site.css?v=3"', 'href="../site.css?v=3"'), ('src="site.js"', 'src="../site.js"'), ('href="fonts/', 'href="../fonts/'), ('data-video="video/', 'data-video="../video/')]
 
 s = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 s = catalog.BLOCK.sub(lambda m: catalog.strip("en"), s)
