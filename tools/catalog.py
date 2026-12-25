@@ -23,14 +23,14 @@ NOTE = {"finanzen": ("Zum Erfassen und Ordnen – keine Finanz- oder Steuerberat
 
 # id, Name, Kategorie, Plattformen, verfügbar?, Website, Stores [(Art, URL)], DE, EN
 APPS = [
- ("shelterfall", "Brinkhold", "spiele", ["iPhone", "Android"], True, "https://shelterfall.minh.systems/", [("apple", APPLE+"6759238842"), ("play", PLAY+"com.minhstudios.shelterfall")],
-  "Endzeit-Strategie mit Ereignissen und wachsendem Überlebensdruck (früher Shelter Fall).", "Post-apocalyptic strategy with events and rising survival pressure (formerly Shelter Fall)."),
- ("nomad", "Nomad Kitchen Tycoon", "spiele", ["iPhone", "Android"], True, S+"NomadKitchenTycoon/", [("apple", APPLE+"6759504817"), ("play", PLAY+"com.minhstudios.nomadkitchen")],
-  "Foodtruck-Management in zwei Städten.", "Food truck management across two cities."),
  ("kontor", "Kontor", "spiele", ["Windows"], True, S+"Kontor/", [("ms", MS+"9NHXXNR55XT6")],
   "Hamburg 1600: Handelskontor führen und die Versicherung erfinden.", "Hamburg, 1600: run a trading house and invent insurance."),
  ("tilebastion", "TileBastion", "spiele", ["Windows"], True, S+"tilebastion/", [("ms", MS+"9P6Z8G17C1JF")],
   "Tower-Defense-Roguelite: Messinggänge legen und mitten in der Welle die Weiche schalten.", "Tower-defense roguelite: lay brass passages and throw a switch mid-wave."),
+ ("shelterfall", "Brinkhold", "spiele", ["iPhone", "Android"], True, "https://shelterfall.minh.systems/", [("apple", APPLE+"6759238842"), ("play", PLAY+"com.minhstudios.shelterfall")],
+  "Endzeit-Strategie mit Ereignissen und wachsendem Überlebensdruck (früher Shelter Fall).", "Post-apocalyptic strategy with events and rising survival pressure (formerly Shelter Fall)."),
+ ("nomad", "Nomad Kitchen Tycoon", "spiele", ["iPhone", "Android"], True, S+"NomadKitchenTycoon/", [("apple", APPLE+"6759504817"), ("play", PLAY+"com.minhstudios.nomadkitchen")],
+  "Foodtruck-Management in zwei Städten.", "Food truck management across two cities."),
  ("signallost", "Signal Lost", "spiele", ["iPhone"], False, S+"SignalLost/", [],
   "Funkstationen bauen und die Verbindung durch die Wildnis wiederherstellen.", "Build relay stations and restore communication across the wilderness."),
  ("cogwisp", "Cogwisp", "spiele", ["Windows", "Android"], True, S+"Cogwisp/", [("ms", MS+"9NSRPBK9PL5N"), ("play", PLAY+"com.minhstudios.cogwisp")],
@@ -114,7 +114,7 @@ APPS = [
 ]
 
 # Auswahl für den Streifen „Jetzt verfügbar“ auf der Startseite (nur Titel mit Store-Link; die großen Spiele stehen darüber)
-FEATURED = ["shelterfall", "nomad", "cogwisp", "tilebastion", "folvane", "monatsklar", "docloft", "shotsift"]
+FEATURED = ["tilebastion", "shelterfall", "nomad", "cogwisp", "folvane", "monatsklar", "docloft", "shotsift"]
 
 L = {
  "de": dict(all="Alle", ok="Verfügbar", soon="In Arbeit", bald="Demnächst", off="Derzeit nicht erhältlich", site="Website",
