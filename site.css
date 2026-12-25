@@ -352,7 +352,7 @@ nav ul a[aria-current]{color:var(--paper)}
 .now{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .nowi{display:flex;gap:14px;align-items:center;padding:14px 16px;border-radius:16px;background:var(--ink2);border:1px solid var(--line)}
 .nowi .ico{width:48px;height:48px;border-radius:12px}
-.nowi>div{min-width:0;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.nowi>div{min-width:0;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .nowi b{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:1.08rem;line-height:1.2}
 .nowi b a{text-decoration:none}
 .nowi b a:hover{color:var(--bronze2)}
