@@ -278,7 +278,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--bronze2);outline-of
 .pf,.st{font-size:.76rem;padding:4px 10px}
 .st.ok{background:#4fbf8a1f;border-color:#4fbf8a80}
 .st.soon{background:#b987461f;border-color:#b9874680}
-.go{margin-top:auto;padding-top:14px;gap:10px 12px}
+.go{margin-top:auto;padding-top:14px;gap:12px}
 .more{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);color:var(--paper);font-weight:600;transition:border-color .2s,color .2s}
 .more:hover{border-color:var(--bronze2)}
 .app.wip{background:transparent;border-style:dashed}
@@ -364,7 +364,7 @@ nav ul a[aria-current]{color:var(--paper)}
 .cat{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));align-items:start}
 .app{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 16px;align-items:start}
 .app>div{display:block}
-.app .go{grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:16px;padding-top:0}
+.app .go{grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:16px;padding-top:0}
 .app .stores{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
 .app .badge img{height:44px}
 
