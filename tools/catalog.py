@@ -102,7 +102,7 @@ APPS = [
  ("violin", ("Violin-Stimmer", "Violin Tuner"), "lernen", ["Browser"], True, S+"Violinen-Stimmer/", [],
   "Die 1/16-Geige im Browser stimmen und die Quinten prüfen.", "Tune a 1/16-size violin in the browser and check the fifths (in German)."),
  ("summgarten", "Summgarten", "kinder", ["iPhone", "Mac", "Windows", "Android"], True, S+"Summgarten/", [("apple", APPLE+"6824160993"), ("play", PLAY+"de.michelnguyen.klanggarten"), ("ms", MS+"9PGTW423BB1H")],
-  "Singender Garten für Kinder von 3 bis 5.", "A singing garden for kids aged 3–5."),
+  "Singender Garten für Kinder von 3 bis 5. Auf dem Mac mit Apple-Chip.", "A singing garden for kids aged 3–5. On Mac, Apple silicon is required."),
  ("reparierer", "Kleiner Reparierer", "kinder", ["Windows", "Android"], True, S+"KleinerReparierer/", [("ms", MS+"9N71QS2JNCVW"), ("play", PLAY+"de.michelnguyen.kleinerreparierer")],
   "Mit Biber Bruno reparieren, putzen und anmalen – ohne Texte, ohne Scheitern.", "Fix, scrub and paint with Bruno the beaver – no reading, no failing."),
  ("gutenacht", ("Gute Nacht, Spielzeug", "Good Night, Toys"), "kinder", ["Android"], True, S+"GuteNachtSpielzeug/", [("play", PLAY+"de.michelnguyen.gutenachtspielzeug")],

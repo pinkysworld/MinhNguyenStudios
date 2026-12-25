@@ -191,7 +191,7 @@ T = [
 ]
 
 PATHS = [('src="brand/badges/', 'src="../brand/badges/'), ('src="img/', 'src="../img/'), ('src="brand/', 'src="../brand/'), ('href="brand/', 'href="../brand/'),
-         ('href="fonts.css"', 'href="../fonts.css"'), ('href="site.css?v=3"', 'href="../site.css?v=3"'), ('src="site.js"', 'src="../site.js"'), ('href="fonts/', 'href="../fonts/'), ('data-video="video/', 'data-video="../video/')]
+         ('href="fonts.css"', 'href="../fonts.css"'), ('href="site.css?v=4"', 'href="../site.css?v=4"'), ('src="site.js"', 'src="../site.js"'), ('href="fonts/', 'href="../fonts/'), ('data-video="video/', 'data-video="../video/')]
 
 s = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 s = catalog.BLOCK.sub(lambda m: catalog.strip("en"), s)
