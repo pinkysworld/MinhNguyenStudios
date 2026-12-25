@@ -365,7 +365,7 @@ nav ul a[aria-current]{color:var(--paper)}
 .app{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 16px;align-items:start}
 .app>div{display:block}
 .app .go{grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:16px;padding-top:0}
-.app .stores{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.app .stores{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .app .badge img{height:44px}
 
 .buybtn{display:inline-flex;align-items:center;height:44px;padding:0 16px;border-radius:8px;background:#ff90e8;color:#000;font-weight:700;font-size:15px;text-decoration:none;border:1px solid #000;white-space:nowrap}
