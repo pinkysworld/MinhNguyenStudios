@@ -53,7 +53,7 @@ APPS = [
   "Fotos und Videos lokal nach Datum sortieren – Originale bleiben unverändert.", "Sort photos and videos by date, locally – originals stay untouched."),
  ("plauderbuch", "Chatbound", "ordnung", ["Windows"], True, S+"Chatbound/", [("ms", MS+"9PJV28CQJV8K")],
   "Exportierte Chats durchsuchen, zusammenführen und als Buch-PDF setzen – lokal, ohne Konto.", "Search and merge exported chats and set them as a book PDF – local, no account."),
- ("scrivlens", "Scrivlens", "ordnung", ["Windows"], True, S+"Scrivlens/", [("ms", MS+"9MVDTXHP98R1")],
+ ("scrivlens", "Scrivlens", "ordnung", ["Windows"], False, S+"Scrivlens/", [],  # nach Freigabe durch den Nutzer: True und [("ms", MS+"9MVDTXHP98R1")]
   "Scrivener-Projekte unter Windows lesen, durchsuchen und nach DOCX, PDF, Markdown oder HTML exportieren – nur lesend, lokal.", "Read and search Scrivener projects on Windows and export them to DOCX, PDF, Markdown or HTML – read-only, local."),
  ("cratemend", "CrateMend", "ordnung", ["Windows"], False, S+"CrateMend/", [],
   "Prüft deine Serato-DJ-Bibliothek und sucht fehlende Musikdateien. Bestehende Serato-Dateien bleiben unverändert.", "Checks your Serato DJ library and looks for missing music files. Existing Serato files stay untouched."),
@@ -84,7 +84,7 @@ APPS = [
  ("vietnamese", "Chào nhà", "lernen", ["Browser"], True, S+"VietnameseTrainer/", [],
   "Freundlicher Browser-Trainer für vietnamesischen Alltag.", "A friendly browser trainer for everyday Vietnamese."),
  ("ridgefocus", "RidgeFocus", "lernen", ["iPhone"], True, S+"RidgeFocus/", [("apple", APPLE+"6758014649")],
-  "Pomodoro-Timer für konzentriertes Arbeiten und Lernen.", "Pomodoro timer for focused work and study."),
+  "Fokus-Timer mit festen Arbeits- und Pausenzeiten.", "A focus timer with set work and break times."),
  ("focusledger", "Focusledger", "lernen", ["Mac"], True, S+"Focusledger-Pro/", [("buy", GUM+"focusledger?wanted=true", ("Direkt kaufen", "Buy direct"))],
   "Privater Fokus-Timer mit Zielen, Journal und Notizen für den Mac.", "A private focus timer with goals, journal and notes for the Mac."),
  ("rootling", "Rootling", "lernen", ["iPhone"], True, S+"Rootling/", [("apple", APPLE+"6758851487")],
