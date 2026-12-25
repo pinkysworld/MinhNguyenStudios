@@ -53,7 +53,7 @@ APPS = [
   "Fotos und Videos lokal nach Datum sortieren – Originale bleiben unverändert.", "Sort photos and videos by date, locally – originals stay untouched."),
  ("plauderbuch", "Chatbound", "ordnung", ["Windows"], True, S+"Chatbound/", [("ms", MS+"9PJV28CQJV8K")],
   "Exportierte Chats durchsuchen, zusammenführen und als Buch-PDF setzen – lokal, ohne Konto.", "Search and merge exported chats and set them as a book PDF – local, no account."),
- ("scrivlens", "Scrivlens", "ordnung", ["Windows"], False, S+"Scrivlens/", [],  # nach Freigabe durch den Nutzer: True und [("ms", MS+"9MVDTXHP98R1")]
+ ("scrivlens", "Scrivlens", "ordnung", ["Windows"], "bald", S+"Scrivlens/", [],  # nach Freigabe durch den Nutzer: True und [("ms", MS+"9MVDTXHP98R1")]
   "Scrivener-Projekte unter Windows lesen, durchsuchen und nach DOCX, PDF, Markdown oder HTML exportieren – nur lesend, lokal.", "Read and search Scrivener projects on Windows and export them to DOCX, PDF, Markdown or HTML – read-only, local."),
  ("cratemend", "CrateMend", "ordnung", ["Windows"], False, S+"CrateMend/", [],
   "Prüft deine Serato-DJ-Bibliothek und sucht fehlende Musikdateien. Bestehende Serato-Dateien bleiben unverändert.", "Checks your Serato DJ library and looks for missing music files. Existing Serato files stay untouched."),
@@ -117,7 +117,7 @@ APPS = [
 FEATURED = ["shelterfall", "nomad", "cogwisp", "tilebastion", "folvane", "monatsklar", "docloft", "shotsift"]
 
 L = {
- "de": dict(all="Alle", ok="Verfügbar", soon="In Arbeit", off="Derzeit nicht erhältlich", site="Website",
+ "de": dict(all="Alle", ok="Verfügbar", soon="In Arbeit", bald="Demnächst", off="Derzeit nicht erhältlich", site="Website",
             kicker="Alles aus unserer Werkstatt", h2="Apps &amp; Spiele",
             lead="Alle Programme und Spiele für Windows, iPhone, iPad, Android und Mac. Die meisten brauchen kein Konto und laufen offline.",
             filter="Nach Bereich filtern", pfilter="Nach Gerät filtern", pfall="Alle Geräte",
@@ -127,7 +127,7 @@ L = {
             s_btn="Alle Apps &amp; Spiele ansehen", s_count="Titel für Windows, iPhone, iPad, Android und Mac",
             title="Apps &amp; Spiele – alle Titel von Minh Nguyen Studios", short="Apps &amp; Spiele – Minh Nguyen Studios",
             desc="Alle Apps und Spiele von Minh Nguyen Studios auf einen Blick – nach Bereich und Gerät filterbar, mit Links zu App Store, Google Play und Microsoft Store."),
- "en": dict(all="All", ok="Available", soon="In the works", off="Currently unavailable", site="Website",
+ "en": dict(all="All", ok="Available", soon="In the works", bald="Coming soon", off="Currently unavailable", site="Website",
             kicker="Everything from our workshop", h2="Apps &amp; games",
             lead="All our software and games for Windows, iPhone, iPad, Android and Mac. Most need no account and work offline.",
             filter="Filter by category", pfilter="Filter by device", pfall="All devices",
@@ -212,7 +212,7 @@ def card(a, lang):
     site = site_url(site, lang)
     title = f'<a href="{site}">{name}</a>' if site else name
     badges = "".join(f'<span class="pf">{PF[lang].get(p, p)}</span>' for p in pfs)
-    st = (f'<span class="st soon">{t["off"]}</span>' if ok == "off" else f'<span class="st ok">{t["ok"]}</span>' if ok else f'<span class="st soon">{t["soon"]}</span>')
+    st = (f'<span class="st soon">{t["off"]}</span>' if ok == "off" else f'<span class="st soon">{t["bald"]}</span>' if ok == "bald" else f'<span class="st ok">{t["ok"]}</span>' if ok else f'<span class="st soon">{t["soon"]}</span>')
     go = (f'<div class="stores">{store_links(stores, lang)}</div>' if stores else "") + (f'<a class="more" href="{site}">{t["site"]} →</a>' if site else "")
     return (f'<article class="app{"" if ok else " wip"}" data-cat="{cat}" data-a="{key}" data-pf="{" ".join("iPhone" if p == "iPad" else p for p in pfs)}">{icon(key, name)}'
             f'<div><h3>{title}</h3><div class="badges">{st}{badges}</div><p>{de if lang == "de" else en}</p></div>'
