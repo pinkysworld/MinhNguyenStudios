@@ -146,12 +146,12 @@ T = [
  ('Summgarten/musik-app-fuer-kinder/">Musik-App für Kinder', 'Summgarten/en/music-app-for-kids/">Music app for kids'),
  ('Summgarten/kinder-zum-singen-bringen/">Kinder zum Singen bringen', 'Summgarten/en/get-kids-to-sing/">Getting kids to sing'),
  # studio
- ('<div class="kicker">Das Studio</div><h2 class="serif">Wer dahintersteckt</h2>', '<div class="kicker">The studio</div><h2 class="serif">Who’s behind it</h2>'),
+ ('<div class="kicker">Das Studio</div><h2 class="serif">Wofür wir stehen</h2>', '<div class="kicker">The studio</div><h2 class="serif">What we stand for</h2>'),
  ('Minh Nguyen Studios ist ein kleines, unabhängiges Studio. Ich entwickle die Apps und Spiele selbst.', 'Minh Nguyen Studios is a small, independent studio. I develop the apps and games myself.'),
- ('<b>Apps</b><p>Die meisten brauchen kein Konto und laufen offline.</p>', '<b>Apps</b><p>Most of them need no account and work offline.</p>'),
- ('<b>Kinderspiele</b><p>Ohne Werbung. Kinder können in Ruhe ausprobieren, was passiert.</p>', '<b>Kids’ games</b><p>No ads. Children can take their time and see what happens.</p>'),
- ('<b>Strategiespiele</b><p>Du planst, entscheidest und lebst mit den Folgen. Das darf auch mal länger dauern.</p>', '<b>Strategy games</b><p>You plan, decide and live with the consequences. That can take a while.</p>'),
- ('<b>Historische Spiele</b><p>Kontor, Germ Theory und Lancet &amp; Linen beruhen auf Recherche. Wo wir vereinfachen, sagen wir es dazu.</p>', '<b>Historical games</b><p>Kontor, Germ Theory and Lancet &amp; Linen are based on research. Where we simplify, we say so.</p>'),
+ ('<b>Staunen</b><p>Jede Welt soll sich beim ersten Blick wie ein kleines Geschenk anfühlen.</p>', '<b>Wonder</b><p>Every world should feel like a small gift at first sight.</p>'),
+ ('<b>Respekt vor Kindern</b><p>Spiele für Kinder ohne Druck, ohne Tricks und mit Eltern im Blick.</p>', '<b>Respect for kids</b><p>Games for children without pressure, without tricks, and with parents in mind.</p>'),
+ ('<b>Echte Tiefe</b><p>Systeme, die man stundenlang erforscht – leicht zu lernen, schwer zu meistern.</p>', '<b>Real depth</b><p>Systems you explore for hours – easy to learn, hard to master.</p>'),
+ ('<b>Geschichte, ernst genommen</b><p>Historische Spiele, gründlich recherchiert und offen darüber, wo sie vereinfachen.</p>', '<b>History, taken seriously</b><p>Historical games, carefully researched and open about where they simplify.</p>'),
  # contact + footer
  ('<div class="kicker">Presse, Partner, Fans</div><h2 class="serif">Schreib uns.</h2>', '<div class="kicker">Press, partners, fans</div><h2 class="serif">Write to us.</h2>'),
  ('Hast du eine Frage zu einer App, einen Fehler gefunden oder eine Presseanfrage? Dann schick eine E-Mail.', 'Got a question about an app, found a bug or writing about us? Send an email.'),
