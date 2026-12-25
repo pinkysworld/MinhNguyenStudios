@@ -37,6 +37,10 @@ APPS = [
   "Entspannte Zahnrad-Rätsel ohne Werbung.", "Relaxing gear puzzles without ads."),
  ("littlekeepings", "Little Keepings", "spiele", ["Windows", "Android"], True, S+"LittleKeepings/", [("ms", MS+"9N1WQT29BF8W"), ("play", PLAY+"de.minhstudios.littlekeepings")],
   "Ruhiges Sortierrätsel ohne Zeitdruck.", "A calm sorting puzzle with no timer."),
+ ("parlorgrid", "ParlorGrid", "spiele", ["Windows"], False, S+"ParlorGrid/", [],
+  "Krimi-Logikrätsel in einem Hotel von 1927: 120 Fälle, die du ohne Raten lösen kannst.", "Detective logic puzzles in a 1927 hotel: 120 cases you can solve without guessing."),
+ ("mycelia", "Mycelia", "spiele", ["iPhone"], False, S+"Mycelia/", [],
+  "Ein Pilzgeflecht unter dem Waldboden wachsen lassen und Bäume mit Nährstoffen versorgen.", "Grow a fungal network beneath the forest floor and supply trees with nutrients."),
  ("folvane", "Folvane", "ordnung", ["Windows"], True, S+"Folvane/", [("ms", MS+"9NSDC58HLFRR"), ("buy", GUM+"folvane?wanted=true", ("Direkt kaufen · 9,99 €", "Buy direct · €9.99"))],
   "Ordner vergleichen, synchronisieren und Backups prüfen – mit Vorschau und Rückgängig.", "Compare and sync folders and check backups – with preview and undo."),
  ("pathrova", "Pathrova", "ordnung", ["Windows"], True, S+"Pathrova/", [("ms", MS+"9NJN21Z01WPM")],
@@ -51,6 +55,10 @@ APPS = [
   "Exportierte Chats durchsuchen, zusammenführen und als Buch-PDF setzen – lokal, ohne Konto.", "Search and merge exported chats and set them as a book PDF – local, no account."),
  ("scrivlens", "Scrivlens", "ordnung", ["Windows"], True, S+"Scrivlens/", [("ms", MS+"9MVDTXHP98R1")],
   "Scrivener-Projekte unter Windows lesen, durchsuchen und nach DOCX, PDF, Markdown oder HTML exportieren – nur lesend, lokal.", "Read and search Scrivener projects on Windows and export them to DOCX, PDF, Markdown or HTML – read-only, local."),
+ ("cratemend", "CrateMend", "ordnung", ["Windows"], False, S+"CrateMend/", [],
+  "Prüft deine Serato-DJ-Bibliothek und sucht fehlende Musikdateien. Bestehende Serato-Dateien bleiben unverändert.", "Checks your Serato DJ library and looks for missing music files. Existing Serato files stay untouched."),
+ ("groovecast", "Groovecast", "ordnung", ["Windows"], False, S+"Groovecast/", [],
+  "Platten und Kassetten aufnehmen, in Titel trennen und als FLAC, MP3 oder WAV speichern.", "Record vinyl and cassettes, split them into tracks and save as FLAC, MP3 or WAV."),
  ("appsweep", "AppSweep", "ordnung", ["Mac"], "off", S+"AppSweep/", [("off", None)],
   "Findet Updates für deine Mac-Apps und öffnet die offiziellen Update-Links.", "Finds updates for your Mac apps and opens the official update links."),
  ("diskloom", "DiskLoom", "ordnung", ["Mac"], True, S+"DiskLoom/", [("buy", GUM+"diskloom?wanted=true", ("Direkt kaufen", "Buy direct"))],
@@ -85,12 +93,24 @@ APPS = [
   "Begleiter für die Pilzzucht zu Hause – kostenlos, Premium optional als Abo oder Einmalkauf.", "A companion for growing mushrooms at home – free, with optional Premium as a subscription or one-time purchase."),
  ("horsehold", "Horsehold", "lernen", ["iPhone"], True, S+"Stable/", [("apple", APPLE+"6826688753")],
   "Stallbuch fürs Pferd: Pflege, Termine und Dokumente.", "A stable book for your horse: care, appointments and documents."),
+ ("hutchbook", "Hutchbook", "lernen", ["Windows"], False, S+"Hutchbook/", [],
+  "Zuchtbuch für Kaninchen: Tiere, Würfe und Stammbäume auf dem eigenen PC.", "Herd book for rabbit breeders: animals, litters and pedigrees on your own PC."),
+ ("stampleaf", "Stampleaf", "lernen", ["Windows"], False, S+"Stampleaf/", [],
+  "Albenblätter für Briefmarken gestalten und in echter Größe drucken.", "Design stamp album pages and print them at actual size."),
+ ("wingrib", "Wing Rib Studio", "lernen", ["Windows"], False, S+"WingRibStudio/", [],
+  "Flügelrippen für RC-Modelle zeichnen und für Laser, Fräse oder Drucker ausgeben.", "Draw wing ribs for RC models and export them for laser, CNC or printer."),
+ ("violin", ("Violin-Stimmer", "Violin Tuner"), "lernen", ["Browser"], True, S+"Violinen-Stimmer/", [],
+  "Die 1/16-Geige im Browser stimmen und die Quinten prüfen.", "Tune a 1/16-size violin in the browser and check the fifths (in German)."),
  ("summgarten", "Summgarten", "kinder", ["iPhone", "Mac", "Windows", "Android"], True, S+"Summgarten/", [("apple", APPLE+"6824160993"), ("play", PLAY+"de.michelnguyen.klanggarten"), ("ms", MS+"9PGTW423BB1H")],
   "Singender Garten für Kinder von 3 bis 5.", "A singing garden for kids aged 3–5."),
  ("reparierer", "Kleiner Reparierer", "kinder", ["Windows", "Android"], True, S+"KleinerReparierer/", [("ms", MS+"9N71QS2JNCVW"), ("play", PLAY+"de.michelnguyen.kleinerreparierer")],
   "Mit Biber Bruno reparieren, putzen und anmalen – ohne Texte, ohne Scheitern.", "Fix, scrub and paint with Bruno the beaver – no reading, no failing."),
  ("gutenacht", ("Gute Nacht, Spielzeug", "Good Night, Toys"), "kinder", ["Android"], True, S+"GuteNachtSpielzeug/", [("play", PLAY+"de.michelnguyen.gutenachtspielzeug")],
   "Ruhiges, interaktives Gute-Nacht-Bilderbuch für Kinder von 3–6 – ohne Lesen, ohne Werbung.", "Calm interactive bedtime picture book for ages 3–6 – no reading, no ads."),
+ ("petalinos", "Petalinos", "kinder", ["Android", "Windows"], False, S+"Petalinos/", [],
+  "Gartenspiel für Kinder von 6 bis 8: einen Weg legen, Helfer aufstellen und die Wespen verscheuchen.", "Garden game for ages 6 to 8: lay a path, place helpers and shoo the wasps away."),
+ ("keeperling", "Keeperling", "kinder", ["Windows", "iPad"], False, S+"Keeperling/", [],
+  "Zoo-Lernspiel für Kinder von 5 bis 10: Tiere füttern, beobachten und im Lexikon nachlesen.", "Zoo learning game for ages 5 to 10: feed animals, watch them and read up in the encyclopedia."),
 ]
 
 # Auswahl für den Streifen „Jetzt verfügbar“ auf der Startseite (nur Titel mit Store-Link; die großen Spiele stehen darüber)
@@ -99,21 +119,21 @@ FEATURED = ["shelterfall", "nomad", "cogwisp", "tilebastion", "folvane", "monats
 L = {
  "de": dict(all="Alle", ok="Verfügbar", soon="In Arbeit", off="Derzeit nicht erhältlich", site="Website",
             kicker="Alles aus unserer Werkstatt", h2="Apps &amp; Spiele",
-            lead="Kleine, private Werkzeuge und ruhige Spiele für Windows, iPhone, iPad, Android und Mac – ohne Konto, meist offline.",
+            lead="Alle Programme und Spiele für Windows, iPhone, iPad, Android und Mac. Die meisten brauchen kein Konto und laufen offline.",
             filter="Nach Bereich filtern", pfilter="Nach Gerät filtern", pfall="Alle Geräte",
             none="Für diese Auswahl gibt es noch nichts.",
             s_kicker="Apps &amp; Spiele", s_h2="Jetzt verfügbar",
-            s_lead="Eine kleine Auswahl. Der ganze Katalog steht auf einer eigenen Seite – mit Filter nach Bereich und Gerät.",
+            s_lead="Eine kleine Auswahl. Alle Titel stehen im Katalog, sortiert nach Bereich und Gerät.",
             s_btn="Alle Apps &amp; Spiele ansehen", s_count="Titel für Windows, iPhone, iPad, Android und Mac",
             title="Apps &amp; Spiele – alle Titel von Minh Nguyen Studios", short="Apps &amp; Spiele – Minh Nguyen Studios",
             desc="Alle Apps und Spiele von Minh Nguyen Studios auf einen Blick – nach Bereich und Gerät filterbar, mit Links zu App Store, Google Play und Microsoft Store."),
  "en": dict(all="All", ok="Available", soon="In the works", off="Currently unavailable", site="Website",
             kicker="Everything from our workshop", h2="Apps &amp; games",
-            lead="Small, private tools and calm games for Windows, iPhone, iPad, Android and Mac – no account, mostly offline.",
+            lead="All our software and games for Windows, iPhone, iPad, Android and Mac. Most need no account and work offline.",
             filter="Filter by category", pfilter="Filter by device", pfall="All devices",
             none="Nothing for this selection yet.",
             s_kicker="Apps &amp; games", s_h2="Available now",
-            s_lead="A small selection. The full catalogue has its own page – with filters for category and device.",
+            s_lead="A small selection. The catalogue lists everything, sorted by category and device.",
             s_btn="See all apps &amp; games", s_count="Titles for Windows, iPhone, iPad, Android and Mac",
             title="Apps &amp; games – everything from Minh Nguyen Studios", short="Apps &amp; games – Minh Nguyen Studios",
             desc="All apps and games from Minh Nguyen Studios at a glance – filter by category and device, with links to the App Store, Google Play and the Microsoft Store."),
@@ -167,7 +187,13 @@ def store_link(st, lang):
     return f'<a class="badge" href="{store_url(k, u, lang)}" target="_blank" rel="noopener">{badge(k, lang)}</a>'
 
 
+# Seiten, deren Sprachfassungen nicht dem Muster folgen: Ordner -> (Deutsch, Englisch)
+SITE_LANG = {S+"Petalinos/": ("de.html", ""), S+"Hutchbook/": ("de/", ""), **{S+n+"/": ("", "en/") for n in ("ParlorGrid", "Stampleaf", "CrateMend", "Groovecast", "WingRibStudio")}}
+
+
 def site_url(site, lang):
+    if site in SITE_LANG:
+        return site + SITE_LANG[site][lang == "en"]
     return site + "en/" if site and lang == "en" and (site == S + "BankRowCheck/" or site.startswith((S + "Summgarten", S + "GuteNachtSpielzeug", S + "Scrivolo"))) else site
 
 
@@ -188,7 +214,7 @@ def card(a, lang):
     badges = "".join(f'<span class="pf">{PF[lang].get(p, p)}</span>' for p in pfs)
     st = (f'<span class="st soon">{t["off"]}</span>' if ok == "off" else f'<span class="st ok">{t["ok"]}</span>' if ok else f'<span class="st soon">{t["soon"]}</span>')
     go = (f'<div class="stores">{store_links(stores, lang)}</div>' if stores else "") + (f'<a class="more" href="{site}">{t["site"]} →</a>' if site else "")
-    return (f'<article class="app{"" if ok else " wip"}" data-cat="{cat}" data-a="{key}" data-pf="{" ".join(pfs)}">{icon(key, name)}'
+    return (f'<article class="app{"" if ok else " wip"}" data-cat="{cat}" data-a="{key}" data-pf="{" ".join("iPhone" if p == "iPad" else p for p in pfs)}">{icon(key, name)}'
             f'<div><h3>{title}</h3><div class="badges">{st}{badges}</div><p>{de if lang == "de" else en}</p></div>'
             + (f'<div class="go">{go}</div>' if go else "") + '</article>')
 
